@@ -1,0 +1,81 @@
+    1  ls
+    2  sudo apt-get update
+    3  sudo apt-get install -y ca-certificates curl gnupg
+    4  sudo mkdir -p /etc/apt/keyrings
+    5  curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg
+    6  NODE_MAJOR=22
+    7  echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+    8  sudo apt-get install nodejs -y
+    9  sudo apt install npm
+   10  history
+   11  npm install react-bootstrap bootstrap
+   12  npx create-react-app pinata_test
+   13  ls
+   14  cd pinata_test/
+   15  ls
+   16  history
+   17  npm start
+   18  ls
+   19  vi package.json 
+   20  npm run build
+   21  ls
+   22  cd build
+   23  ls
+   24  vi index.html
+   25  cd static
+   26  ls
+   27  cd ..
+   28  ls
+   29  curl
+   30  curl --help
+   31  sudo apt-get install curl jq -y
+   32  read -rsp "Enter Pinata JWT: " PINATA_JWT
+   33  echo $PINATA_JWT
+   34  export PINATA_JWT
+   35  echo
+   36  echo $PINATA_JWT
+   37  VI upload_ipfs.sh
+   38  vi upload_ipfs.sh
+   39  chmod 777 upload_ipfs.sh 
+   40  ./upload_ipfs.sh
+   41  ls
+   42  vi upload_ipfs.sh 
+   43  pwd
+   44  vi upload_ipfs.sh 
+   45  ./upload_ipfs.sh
+   46  vi upload_ipfs.sh 
+   47  ./upload_ipfs.sh
+   48  vi upload_ipfs.sh 
+   49  cd build
+   50  ls
+   51  cd ..
+   52  vi upload_ipfs.sh 
+   53  ./upload_ipfs.sh
+   54  vi upload_ipfs.sh 
+   55  ./upload_ipfs.sh
+   56  vi upload_ipfs.sh 
+   57  ./upload_ipfs.sh
+   58  echo ${#PINATA_JWT}
+   59  echo $PINATA_JWT
+   60  curl -i   -X GET   "https://api.pinata.cloud/data/testAuthentication"   -H "Authorization: Bearer $PINATA_JWT"
+   61  TEST="123"
+   62  echo $TEST
+   63  PINATA_JWT=1111111111111111111111122222222222222222222233333333333333333pDOQYTRDBc
+   64  curl -i   -X GET   "https://api.pinata.cloud/data/testAuthentication"   -H "Authorization: Bearer $PINATA_JWT"
+   65  ./upload_ipfs.sh
+   66  ls
+   67  cp upload_ipfs.sh     build/
+   68  ls
+   69  vi upload_ipfs.sh 
+   70  ./upload_ipfs.sh
+#### final solution is to run 'upload_ipfs.sh' under project directory
+#### /home/unbuntu/pinata_test
+#### set the build directory to "build"     with NO backslashes.... 
+ubuntu@ip-172-31-14-219:~/pinata_test$ pwd
+/home/ubuntu/pinata_test
+ubuntu@ip-172-31-14-219:~/pinata_test$
+
+
+  71  cd build
+   72  ls
+  103  history > history.dat
