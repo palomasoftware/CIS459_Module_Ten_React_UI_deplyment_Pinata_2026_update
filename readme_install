@@ -60,6 +60,9 @@
    60  curl -i   -X GET   "https://api.pinata.cloud/data/testAuthentication"   -H "Authorization: Bearer $PINATA_JWT"
    61  TEST="123"
    62  echo $TEST
+NOTE: i had to enter the PINATA_JWT directly with: PINATA_JWT=<IDENTIFIER_FROM_PINATA_WEBSITE>
+
+
    63  PINATA_JWT=1111111111111111111111122222222222222222222233333333333333333pDOQYTRDBc
    64  curl -i   -X GET   "https://api.pinata.cloud/data/testAuthentication"   -H "Authorization: Bearer $PINATA_JWT"
    65  ./upload_ipfs.sh
